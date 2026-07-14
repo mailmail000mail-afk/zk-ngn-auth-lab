@@ -1,0 +1,62 @@
+{
+  "scenarios": [
+    {
+      "scenario": "honest-prover",
+      "expected": "accept",
+      "observed": "accept",
+      "passed": true,
+      "reason": "accepted"
+    },
+    {
+      "scenario": "wrong-secret",
+      "expected": "reject",
+      "observed": "reject",
+      "passed": true,
+      "reason": "invalid-proof"
+    },
+    {
+      "scenario": "context-substitution",
+      "expected": "reject",
+      "observed": "reject",
+      "passed": true,
+      "reason": "context-mismatch"
+    },
+    {
+      "scenario": "replay",
+      "expected": "first-accept-second-reject",
+      "observed": "accept-reject",
+      "passed": true,
+      "reason": "unknown-or-consumed-challenge"
+    },
+    {
+      "scenario": "random-forgery",
+      "expected": "reject",
+      "observed": "reject",
+      "passed": true,
+      "reason": "invalid-proof"
+    },
+    {
+      "scenario": "cross-slice-correlation",
+      "expected": "different-pseudonyms-and-public-keys",
+      "observed": "different",
+      "passed": true,
+      "reason": "pairwise-derivation"
+    },
+    {
+      "scenario": "verifier-database-exposure",
+      "expected": "public-data-only",
+      "observed": "public-data-only",
+      "passed": true,
+      "reason": "verifier-stores-public-key-and-realm"
+    },
+    {
+      "scenario": "ephemeral-reuse-negative-control",
+      "expected": "secret-recoverable",
+      "observed": "secret-recovered",
+      "passed": true,
+      "reason": "demonstrates-why-fresh-randomness-is-mandatory"
+    }
+  ],
+  "passed": 8,
+  "total": 8
+}

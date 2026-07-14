@@ -1,0 +1,23 @@
+test_small_benchmark_and_outputs (test_benchmark.BenchmarkTests.test_small_benchmark_and_outputs) ... ok
+test_attack_suite (test_flows.FlowTests.test_attack_suite) ... ok
+test_authentication_and_replay_rejection (test_flows.FlowTests.test_authentication_and_replay_rejection) ... ok
+test_bootstrap_separates_private_and_public_state (test_flows.FlowTests.test_bootstrap_separates_private_and_public_state) ... ok
+test_expired_challenge (test_flows.FlowTests.test_expired_challenge) ... ok
+test_high_level_authenticate (test_flows.FlowTests.test_high_level_authenticate) ... ok
+test_hmac_baseline (test_flows.FlowTests.test_hmac_baseline) ... ok
+test_loopback_http_flow (test_flows.FlowTests.test_loopback_http_flow) ... ok
+test_pairwise_credentials_differ_across_slices (test_flows.FlowTests.test_pairwise_credentials_differ_across_slices) ... ok
+test_group_parameters (test_schnorr.SchnorrTests.test_group_parameters) ... ok
+test_nonce_reuse_extractor_negative_control (test_schnorr.SchnorrTests.test_nonce_reuse_extractor_negative_control) ... ok
+test_transport_round_trip (test_schnorr.SchnorrTests.test_transport_round_trip) ... ok
+test_valid_proof (test_schnorr.SchnorrTests.test_valid_proof) ... ok
+test_wrong_nonce_is_rejected (test_schnorr.SchnorrTests.test_wrong_nonce_is_rejected) ... ok
+test_wrong_secret_is_rejected (test_schnorr.SchnorrTests.test_wrong_secret_is_rejected) ... ok
+test_wrong_statement_is_rejected (test_schnorr.SchnorrTests.test_wrong_statement_is_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 1.173s
+
+OK
+HTTP 127.0.0.1 - "POST /challenge HTTP/1.1" 200 -
+HTTP 127.0.0.1 - "POST /verify HTTP/1.1" 200 -

@@ -1,0 +1,73 @@
+{
+  "schema_version": "1.0",
+  "generated_at_utc": "2026-07-13T16:37:12.788493+00:00",
+  "iterations": 200,
+  "warmup": 20,
+  "environment": {
+    "python": "3.12.13",
+    "implementation": "CPython",
+    "platform": "Linux-6.12.47-x86_64-with-glibc2.39",
+    "processor": "x86_64",
+    "cpu_count": 9
+  },
+  "profile": {
+    "proof": "Schnorr NIZK with Fiat-Shamir transform",
+    "group": "RFC 5114 MODP 2048/256 (group 24)",
+    "hash": "SHA-256",
+    "challenge_nonce_bytes": 32
+  },
+  "metrics": {
+    "zkp_prove": {
+      "mean_ms": 5.255693,
+      "median_ms": 5.236596,
+      "p95_ms": 5.406873,
+      "min_ms": 5.150716,
+      "max_ms": 5.763531,
+      "stdev_ms": 0.079532
+    },
+    "zkp_verify": {
+      "mean_ms": 10.486089,
+      "median_ms": 10.451283,
+      "p95_ms": 10.724891,
+      "min_ms": 10.28006,
+      "max_ms": 11.339658,
+      "stdev_ms": 0.140896
+    },
+    "zkp_end_to_end": {
+      "mean_ms": 16.110717,
+      "median_ms": 15.8892,
+      "p95_ms": 17.037905,
+      "min_ms": 15.522912,
+      "max_ms": 17.418578,
+      "stdev_ms": 0.476004
+    },
+    "hmac_respond": {
+      "mean_ms": 0.012312,
+      "median_ms": 0.011522,
+      "p95_ms": 0.018508,
+      "min_ms": 0.00666,
+      "max_ms": 0.028423,
+      "stdev_ms": 0.003264
+    },
+    "hmac_verify": {
+      "mean_ms": 0.003585,
+      "median_ms": 0.003345,
+      "p95_ms": 0.004537,
+      "min_ms": 0.002654,
+      "max_ms": 0.023466,
+      "stdev_ms": 0.001535
+    }
+  },
+  "payload_bytes": {
+    "challenge_request_json": 201,
+    "challenge_response_json": 294,
+    "zkp_authentication_json": 746,
+    "hmac_authentication_json": 312,
+    "binary_zkp_commitment_plus_response": 288,
+    "binary_hmac_response": 32
+  },
+  "verifier_secret_state": {
+    "zkp": "public key, realm, one-time challenge state",
+    "hmac": "shared long-term secret, one-time challenge state"
+  }
+}

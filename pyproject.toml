@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "zk-ngn-auth-lab"
+version = "1.0.0"
+description = "Reproducible Schnorr/Fiat-Shamir zero-knowledge authentication lab for 5G/6G network-slice research"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "Daniil Kulish"}]
+keywords = ["zero-knowledge", "5g", "6g", "schnorr", "fiat-shamir", "authentication"]
+dependencies = []
+
+[project.scripts]
+zk-ngn-auth = "zk_ngn_auth.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
